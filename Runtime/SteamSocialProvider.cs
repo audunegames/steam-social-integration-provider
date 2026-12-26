@@ -41,7 +41,7 @@ namespace Audune.Social.Steam
     /// <summary>
     /// Returns the Steam Application ID.
     /// </summary>
-    public ulong steamApplicationId => _steamApplicationId;
+    public uint steamApplicationId => _steamApplicationId;
     
     /// <inheritdoc/>
     public override bool isInitialized => _initialized;
